@@ -1,0 +1,239 @@
+{
+  "subjectId": "forensic",
+  "subject": "Forensic Medicine",
+  "code": "FORENSIC-MBBS",
+  "version": "2026.1.0",
+  "description": "High-yield MBBS Forensic Medicine & Toxicology Question Bank tailored for Bangladesh Professional Examinations.",
+  "chapters": [
+    {
+      "id": "for-ch-01",
+      "number": 1,
+      "title": "Introduction to Forensic Medicine",
+      "questions": [
+        {
+          "id": "FOR001",
+          "question": "Define Forensic Medicine and distinguish it from Medical Jurisprudence.",
+          "answer": "Forensic Medicine (Legal Medicine) is the application of medical and paramedical knowledge for the administration of justice and elucidation of legal problems (e.g., autopsy, age estimation, injury certification).\n\nMedical Jurisprudence deals with the legal responsibilities, rights, and ethical duties of physicians in medical practice (e.g., professional negligence, consent, professional secrecy).",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "FOR002",
+          "question": "What is a Dying Declaration? State its evidentiary value and recording procedure.",
+          "answer": "A dying declaration is a written or oral statement made by a person who is dying as a result of an unlawful act, relating to the cause or circumstances of their death (Section 32 of the Evidence Act).\n\nProcedure: Ideally recorded by a Magistrate; if time does not permit, a doctor may record it in the presence of two disinterested witnesses after certifying that the patient is in compos mentis (sound mind). Unlike a dying deposition, no oath or cross-examination is required, and it becomes admissible if the person dies.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "DU / CU Prof"
+        }
+      ]
+    },
+    {
+      "id": "for-ch-02",
+      "number": 2,
+      "title": "Identification",
+      "questions": [
+        {
+          "id": "FOR003",
+          "question": "List the medico-legal importance of age estimation in Bangladesh.",
+          "answer": "1. Criminal responsibility (Penal Code Section 82 & 83; Children Act).\n2. Consent to medical/surgical examination and treatment.\n3. Sexual offences and statutory rape determination.\n4. Marriage eligibility (Child Marriage Restraint Act).\n5. Employment eligibility, retirement, and judicial majority (18 years).",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "FOR004",
+          "question": "What is Dactylography? Why is it considered the most reliable method of identification?",
+          "answer": "Dactylography (Galton system) is the study and comparison of fingerprint ridge patterns (loops, whorls, arches, composites).\n\nReliability: Epidermal ridge patterns are formed in fetal life (around 12–16 weeks), remain completely unchanged throughout life until decomposition destroys the dermis, and are unique to every individual (even monozygotic twins have distinct fingerprints).",
+          "type": "viva",
+          "important": true,
+          "examTag": "Viva Card"
+        }
+      ]
+    },
+    {
+      "id": "for-ch-03",
+      "number": 3,
+      "title": "Medical Jurisprudence",
+      "questions": [
+        {
+          "id": "FOR005",
+          "question": "Define Informed Consent and state when consent is NOT required in medical practice.",
+          "answer": "Informed consent is a voluntary agreement given by a competent patient after full disclosure of the nature of the illness, proposed procedure, expected benefits, material risks, and reasonable alternatives.\n\nExceptions where consent is not required:\n1. Medical emergencies where delay threatens life or limb and the patient is unconscious with no surrogate available.\n2. Court-ordered examination of an accused person (Section 53 CrPC).\n3. Notifiable infectious diseases / public health emergencies.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "FOR006",
+          "question": "What are the four D's required to establish professional medical negligence (malpractice)?",
+          "answer": "To prove civil medical negligence, the plaintiff must establish:\n1. Duty of care existed between doctor and patient.\n2. Dereliction (breach) of that standard duty of care.\n3. Direct causation (the breach directly caused the harm).\n4. Damage (actual physical, mental, or financial injury occurred).",
+          "type": "viva",
+          "important": true,
+          "examTag": "Viva Favorite"
+        }
+      ]
+    },
+    {
+      "id": "for-ch-04",
+      "number": 4,
+      "title": "Death and its Changes",
+      "questions": [
+        {
+          "id": "FOR007",
+          "question": "Differentiate between Rigor Mortis and Cadaveric Spasm.",
+          "answer": "Rigor Mortis: Post-mortem stiffening of all voluntary and involuntary muscles due to ATP depletion; preceded by primary relaxation; starts 1–2 hours after death, fully develops by 12 hours, and passes off in 24–36 hours (climate-dependent); moderate force breaks it.\n\nCadaveric Spasm (Instantaneous Rigor): Immediate stiffening of a specific group of voluntary muscles at the moment of death without primary relaxation, seen in violent deaths (e.g., clutching weeds in drowning or a weapon in suicide). Cannot be simulated after death and requires great force to overcome.",
+          "type": "essay_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "FOR008",
+          "question": "State the medico-legal importance of Post-Mortem Staining (Livor Mortis).",
+          "answer": "1. Reliable sign of death.\n2. Helps estimate time since death (appears 1–3 hours, fixes in 6–8 hours).\n3. Indicates the posture of the body after death and whether the body was moved after fixation.\n4. Color may suggest cause of death (cherry-red in CO poisoning, dark brown in methemoglobinemia, bright pink in hypothermia).",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Written"
+        }
+      ]
+    },
+    {
+      "id": "for-ch-05",
+      "number": 5,
+      "title": "Mechanical Injuries",
+      "questions": [
+        {
+          "id": "FOR009",
+          "question": "Differentiate between an incised wound and a lacerated wound.",
+          "answer": "Incised wound: Caused by sharp-edged weapon (knife, razor); margins are clean-cut and everted; length is greater than depth; minimal bruising; hair bulbs cleanly cut; profuse external hemorrhage.\n\nLacerated wound: Caused by blunt force against bony prominence; margins are irregular, bruised, and undermined; bridging tissue/hair strands present across the wound floor; less external bleeding due to crushed vessels.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "FOR010",
+          "question": "How do you determine the age of a bruise (contusion) by its color changes?",
+          "answer": "Color progression due to hemoglobin breakdown:\n- Fresh (0–few hours): Red\n- 1–3 days: Blue / Purple-black\n- 4–5 days: Bluish-brown / Greenish (biliverdin)\n- 7–10 days: Yellow (bilirubin)\n- 14 days: Normal skin color restored.\n(Note: Subconjunctival hemorrhage stays bright red due to direct atmospheric oxygenation.)",
+          "type": "viva",
+          "important": true,
+          "examTag": "Viva Card"
+        }
+      ]
+    },
+    {
+      "id": "for-ch-06",
+      "number": 6,
+      "title": "Regional Injuries",
+      "questions": [
+        {
+          "id": "FOR011",
+          "question": "Distinguish between Coup and Contrecoup brain injuries.",
+          "answer": "Coup injury occurs directly beneath the point of impact on the skull, classically seen when a moving object strikes a stationary head.\n\nContrecoup injury occurs on the side diagonally opposite to the point of impact due to sudden deceleration and brain rebound against the irregular inner table of the skull, classically seen when a moving head strikes a fixed surface (e.g., fall on occiput causing frontal/temporal contusions).",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "FOR012",
+          "question": "Compare Extradural (Epidural) and Subdural hemorrhage.",
+          "answer": "Extradural hemorrhage: Usually arterial (middle meningeal artery rupture from temporal bone fracture); biconvex/lens-shaped on CT; classically shows a lucid interval.\n\nSubdural hemorrhage: Usually venous (bridging cortical veins); crescent-shaped on CT; common in elderly, alcoholics, or shaken infant syndrome; often lacks a fracture.",
+          "type": "short_question",
+          "important": false,
+          "examTag": "Written"
+        }
+      ]
+    },
+    {
+      "id": "for-ch-07",
+      "number": 7,
+      "title": "Firearm Injuries",
+      "questions": [
+        {
+          "id": "FOR013",
+          "question": "Differentiate between the entry and exit wounds of a rifled firearm at intermediate range.",
+          "answer": "Entry wound: Smaller or equal to bullet diameter; inverted margins; abrasion collar and grease/dirt collar present; powder tattooing/stippling and blackening present around wound at close/intermediate range; less bleeding.\n\nExit wound: Usually larger and irregular/stellate; everted margins; no abrasion collar, grease collar, blackening, or tattooing; profuse bleeding.",
+          "type": "essay_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "FOR014",
+          "question": "What is 'choking' in a shotgun barrel and what is its purpose?",
+          "answer": "Choking is a slight constriction at the muzzle end of a smooth-bore shotgun barrel. It keeps the lead shot pellets clustered together over a longer distance after leaving the muzzle, increasing effective range and penetration.",
+          "type": "viva",
+          "important": false,
+          "examTag": "Viva Card"
+        }
+      ]
+    },
+    {
+      "id": "for-ch-08",
+      "number": 8,
+      "title": "Asphyxial Death",
+      "questions": [
+        {
+          "id": "FOR015",
+          "question": "Compare the post-mortem findings of Hanging vs Ligature Strangulation.",
+          "answer": "Hanging (usually suicidal): Ligature mark is oblique, incomplete (gap at knot), located high up above the thyroid cartilage; parchmentized groove; dribbling of saliva from angle of mouth; neck muscles rarely bruised; fracture of hyoid bone uncommon in young adults.\n\nLigature Strangulation (usually homicidal): Ligature mark is horizontal, complete, located at or below the thyroid cartilage; marked bruising of neck muscles and subcutaneous tissue; thyroid/cricoid cartilage fractures common; intense facial congestion and petechiae.",
+          "type": "essay_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "FOR016",
+          "question": "What is the Diatom test and why is it performed in suspected drowning?",
+          "answer": "Diatoms are microscopic unicellular algae with silica cell walls found in natural water bodies. In antemortem drowning, water aspirated into alveoli enters pulmonary capillaries and reaches distant organs (bone marrow of femur, liver, kidney). Demonstrating matching diatoms in bone marrow and the drowning water medium confirms antemortem drowning even in putrefied bodies.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "DU Prof"
+        }
+      ]
+    },
+    {
+      "id": "for-ch-09",
+      "number": 9,
+      "title": "Sexual Offences",
+      "questions": [
+        {
+          "id": "FOR017",
+          "question": "What specimens are collected during medical examination of a victim of alleged sexual assault?",
+          "answer": "With proper informed consent and chain-of-custody:\n1. Clothing worn during the assault (air-dried, paper-packaged).\n2. Vaginal / cervical / anal / oral swabs for spermatozoa, acid phosphatase, and DNA profiling.\n3. Nail clippings/scrapings and foreign hair/debris.\n4. Blood and urine samples (DNA reference, toxicology/alcohol, pregnancy test).\n5. Documentation of all physical and genital injuries.",
+          "type": "clinical",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "FOR018",
+          "question": "What are the medico-legal signs of recent defloration?",
+          "answer": "Fresh hymenal tears (commonly at 5, 7, or 6 o'clock positions) with red, swollen, tender margins that bleed on touch; surrounding fourchette or posterior commissure abrasions; presence of seminal fluid or spermatozoa in the vaginal vault (within 48–72 hours).",
+          "type": "short_question",
+          "important": false,
+          "examTag": "Written"
+        }
+      ]
+    },
+    {
+      "id": "for-ch-10",
+      "number": 10,
+      "title": "Toxicology",
+      "questions": [
+        {
+          "id": "FOR019",
+          "question": "Describe the clinical features and management of acute Organophosphorus (OPC) poisoning.",
+          "answer": "Clinical features (SLUDGE + Nicotinic + CNS): Salivation, Lacrimation, Urination, Defecation, GI cramps, Emesis, miosis (pinpoint pupils), bronchorrhea, bronchospasm, bradycardia, muscle fasciculations, and respiratory paralysis.\n\nManagement:\n1. Airway, breathing, circulation; suction secretions.\n2. Decontamination: Remove contaminated clothes, wash skin, gastric lavage if recent ingestion.\n3. Specific antidotes: IV Atropine (2–4 mg every 5–10 min until full atropinization—clear lungs, dry mucosa, dilated pupils) + IV Pralidoxime (2-PAM).\n4. Diazepam for seizures if present.",
+          "type": "essay_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "FOR020",
+          "question": "Mention the characteristic features of chronic Arsenic poisoning.",
+          "answer": "1. Rain-drop skin pigmentation and hyperkeratosis of palms and soles.\n2. Aldrich-Mees lines (transverse white bands on fingernails).\n3. Peripheral neuropathy (glove-and-stocking sensory loss, wrist/foot drop).\n4. Garlicky odor of breath and recurrent GI irritation.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Viva & Written"
+        }
+      ]
+    }
+  ]
+}

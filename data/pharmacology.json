@@ -1,0 +1,295 @@
+{
+  "subjectId": "pharmacology",
+  "subject": "Pharmacology",
+  "code": "PHARM-MBBS",
+  "version": "2026.1.0",
+  "description": "High-yield MBBS Pharmacology Question Bank tailored for Bangladesh Professional Examinations (Short, Essay, Clinical & Viva).",
+  "chapters": [
+    {
+      "id": "pharm-ch-01",
+      "number": 1,
+      "title": "General Pharmacology",
+      "questions": [
+        {
+          "id": "PHARM001",
+          "question": "Define bioavailability.",
+          "answer": "Bioavailability is the fraction of an administered dose of unchanged drug that reaches systemic circulation.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "DU / RU / CU Prof"
+        },
+        {
+          "id": "PHARM002",
+          "question": "What is first-pass metabolism? Name four drugs with high first-pass hepatic extraction.",
+          "answer": "First-pass (presystemic) metabolism is the metabolic biotransformation of a drug in the gut wall and liver before it reaches the systemic circulation after oral administration.\n\nExamples of drugs with high first-pass metabolism:\n1. Propranolol\n2. Lidocaine (Lignocaine)\n3. Nitroglycerin (Glyceryl trinitrate)\n4. Morphine / Verapamil",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "PHARM003",
+          "question": "Differentiate between zero-order and first-order kinetics with examples.",
+          "answer": "First-order kinetics: A constant fraction of drug is eliminated per unit time; rate of elimination is directly proportional to plasma drug concentration; plasma half-life (t1/2) remains constant. Examples: Most drugs (Paracetamol at therapeutic dose, Gentamicin).\n\nZero-order kinetics: A constant amount of drug is eliminated per unit time regardless of plasma concentration because metabolic enzymes are saturated; t1/2 increases with dose. Examples: Ethanol, Phenytoin (at high dose), Aspirin (high dose), Warfarin (capacity-limited).",
+          "type": "essay_question",
+          "important": true,
+          "examTag": "Viva & Written"
+        },
+        {
+          "id": "PHARM004",
+          "question": "Define Therapeutic Index (TI). What is its clinical significance?",
+          "answer": "Therapeutic Index (TI) is the ratio of the median lethal dose (LD50) or median toxic dose (TD50) to the median effective dose (ED50): TI = TD50 / ED50.\n\nClinical significance: It measures the margin of safety of a drug. Drugs with a narrow TI (e.g., Digoxin, Lithium, Warfarin, Aminoglycosides, Theophylline) require careful dose titration and therapeutic drug monitoring (TDM).",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "PHARM005",
+          "question": "What is plasma half-life (t1/2)? How many half-lives are required to reach steady-state plasma concentration?",
+          "answer": "Plasma half-life (t1/2) is the time required for the plasma concentration of a drug to decrease by 50% during the elimination phase.\n\nFor a drug following first-order kinetics administered at fixed intervals, approximately 4 to 5 half-lives are required to achieve steady-state concentration (Css) or complete elimination.",
+          "type": "viva",
+          "important": false,
+          "examTag": "Viva Card"
+        }
+      ]
+    },
+    {
+      "id": "pharm-ch-02",
+      "number": 2,
+      "title": "Autonomic Nervous System",
+      "questions": [
+        {
+          "id": "PHARM006",
+          "question": "Why is Atropine combined with Neostigmine in the reversal of non-depolarizing neuromuscular blockade?",
+          "answer": "Neostigmine inhibits acetylcholinesterase, increasing acetylcholine at both nicotinic (NMJ) and muscarinic sites. Atropine (an antimuscarinic agent) is given concurrently to block unwanted muscarinic side effects such as bradycardia, bronchospasm, excessive salivation, and abdominal cramps, while leaving nicotinic NMJ reversal intact.",
+          "type": "clinical",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "PHARM007",
+          "question": "State the mechanism of action and clinical uses of Pralidoxime (2-PAM) in organophosphorus poisoning.",
+          "answer": "Mechanism: Pralidoxime is a cholinesterase reactivator. Its oxime group binds to the phosphorus atom of the phosphorylated acetylcholinesterase enzyme and cleaves the bond, regenerating active enzyme—provided it is given before 'aging' occurs.\n\nClinical use: Used as an adjunct to Atropine in moderate-to-severe organophosphorus insecticide poisoning to reverse nicotinic muscle weakness and respiratory paralysis.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Toxicology Overlap"
+        },
+        {
+          "id": "PHARM008",
+          "question": "Compare the cardiovascular effects of Adrenaline and Noradrenaline.",
+          "answer": "Adrenaline acts on alpha-1, alpha-2, beta-1, and beta-2 receptors. At therapeutic doses, it increases systolic BP, lowers or slightly alters diastolic BP (beta-2 vasodilation in skeletal muscle), and widens pulse pressure with marked tachycardia.\n\nNoradrenaline acts primarily on alpha-1, alpha-2, and beta-1 (minimal beta-2). It increases both systolic and diastolic BP (marked vasoconstriction), raising mean arterial pressure and triggering reflex vagal bradycardia.",
+          "type": "essay_question",
+          "important": false,
+          "examTag": "Written"
+        }
+      ]
+    },
+    {
+      "id": "pharm-ch-03",
+      "number": 3,
+      "title": "Central Nervous System",
+      "questions": [
+        {
+          "id": "PHARM009",
+          "question": "Why is Levodopa combined with Carbidopa in the treatment of Parkinson's disease?",
+          "answer": "Carbidopa is a peripheral dopa-decarboxylase inhibitor that cannot cross the blood-brain barrier. Combining it with Levodopa:\n1. Prevents peripheral conversion of Levodopa to dopamine.\n2. Increases the fraction of Levodopa entering the CNS (allowing lower doses).\n3. Reduces peripheral side effects such as nausea, vomiting, orthostatic hypotension, and cardiac arrhythmias.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "PHARM010",
+          "question": "Why are benzodiazepines preferred over barbiturates as sedative-hypnotics?",
+          "answer": "1. Higher therapeutic index and wider margin of safety.\n2. Benzodiazepines increase the frequency of GABA-A chloride channel opening (requiring endogenous GABA), whereas barbiturates prolong opening duration and directly mimic GABA at high doses causing severe medullary depression.\n3. Minimal hepatic microsomal enzyme induction.\n4. Availability of a specific antagonist (Flumazenil).\n5. Less distortion of REM sleep and lower dependence potential.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "DU Prof"
+        },
+        {
+          "id": "PHARM011",
+          "question": "State the absolute contraindications of Morphine.",
+          "answer": "1. Head injury and raised intracranial pressure (CO2 retention causes cerebral vasodilation and masks pupillary signs).\n2. Bronchial asthma and severe COPD (respiratory depression and histamine-mediated bronchospasm).\n3. Undiagnosed acute abdomen (masks diagnostic pain).\n4. Biliary colic (causes spasm of Sphincter of Oddi).\n5. Neonates and extremes of age.",
+          "type": "viva",
+          "important": true,
+          "examTag": "Viva Favorite"
+        }
+      ]
+    },
+    {
+      "id": "pharm-ch-04",
+      "number": 4,
+      "title": "Cardiovascular Pharmacology",
+      "questions": [
+        {
+          "id": "PHARM012",
+          "question": "Explain the mechanism of action of Digoxin in congestive heart failure.",
+          "answer": "Digoxin inhibits the Na+/K+-ATPase pump on cardiac myocyte membranes. This raises intracellular Na+, reducing Ca2+ extrusion via the Na+/Ca2+ exchanger. Increased intracellular Ca2+ stored in the sarcoplasmic reticulum enhances actin-myosin cross-bridging, producing a positive inotropic effect. It also increases vagal tone, slowing AV nodal conduction.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "PHARM013",
+          "question": "Why do ACE inhibitors cause a dry cough, and how is it managed?",
+          "answer": "ACE (kininase II) normally degrades bradykinin in addition to converting Angiotensin I to II. ACE inhibition causes accumulation of bradykinin and substance P in bronchial mucosa, triggering a persistent dry, irritating cough in 5–20% of patients.\n\nManagement: Discontinue the ACE inhibitor and switch to an Angiotensin II Receptor Blocker (ARB) such as Losartan or Valsartan, which does not inhibit bradykinin breakdown.",
+          "type": "clinical",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "PHARM014",
+          "question": "List the major adverse effects of Furosemide.",
+          "answer": "1. Hypokalemia and metabolic alkalosis\n2. Hyponatremia and hypovolemia / postural hypotension\n3. Hypocalcemia and hypomagnesemia\n4. Hyperuricemia (precipitating gout)\n5. Ototoxicity (especially with rapid IV bolus or concurrent aminoglycosides)\n6. Hyperglycemia (mild)",
+          "type": "short_question",
+          "important": false,
+          "examTag": "Written"
+        }
+      ]
+    },
+    {
+      "id": "pharm-ch-05",
+      "number": 5,
+      "title": "Autacoids",
+      "questions": [
+        {
+          "id": "PHARM015",
+          "question": "Differentiate between first-generation and second-generation H1 antihistamines.",
+          "answer": "First-generation (e.g., Chlorpheniramine, Promethazine, Diphenhydramine): Cross the blood-brain barrier, cause marked sedation, possess significant anticholinergic effects, and have shorter duration of action.\n\nSecond-generation (e.g., Cetirizine, Loratadine, Fexofenadine): Poorly cross the BBB, non-sedating or minimally sedating, lack anticholinergic activity, and allow once-daily dosing.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "PHARM016",
+          "question": "Why is low-dose Aspirin used for antiplatelet prophylaxis?",
+          "answer": "Low-dose Aspirin (75–150 mg/day) irreversibly acetylates platelet COX-1 in the portal circulation, preventing thromboxane A2 (TXA2) synthesis for the entire lifespan of the platelet (7–10 days) since platelets lack nuclei to synthesize new COX. Vascular endothelial cells, however, retain nuclei and rapidly regenerate COX-2 to produce prostacyclin (PGI2), shifting the balance toward platelet inhibition.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Viva & Written"
+        }
+      ]
+    },
+    {
+      "id": "pharm-ch-06",
+      "number": 6,
+      "title": "Respiratory Pharmacology",
+      "questions": [
+        {
+          "id": "PHARM017",
+          "question": "Outline the pharmacological management of acute severe bronchial asthma.",
+          "answer": "1. High-flow oxygen.\n2. Nebulized short-acting beta-2 agonist (Salbutamol) every 20 minutes initially.\n3. Nebulized Ipratropium bromide added for severe airflow obstruction.\n4. Systemic corticosteroids: IV Hydrocortisone or oral Prednisolone.\n5. IV Magnesium sulfate (2 g) if poor initial response.\n6. Avoid sedatives and monitor peak expiratory flow rate (PEFR) and arterial blood gases.",
+          "type": "clinical",
+          "important": true,
+          "examTag": "Clinical & Prof"
+        },
+        {
+          "id": "PHARM018",
+          "question": "Why should patients rinse their mouth after using inhaled corticosteroids (e.g., Beclomethasone)?",
+          "answer": "A large fraction of an inhaled steroid deposits in the oropharynx, causing local immunosuppression that predisposes to oropharyngeal candidiasis (oral thrush) and dysphonia. Rinsing the mouth and spitting out water after each inhalation markedly reduces local deposition and prevents candidiasis.",
+          "type": "viva",
+          "important": false,
+          "examTag": "Viva Card"
+        }
+      ]
+    },
+    {
+      "id": "pharm-ch-07",
+      "number": 7,
+      "title": "Gastrointestinal Pharmacology",
+      "questions": [
+        {
+          "id": "PHARM019",
+          "question": "Explain why Proton Pump Inhibitors (Omeprazole) are administered 30 minutes before breakfast.",
+          "answer": "PPIs are prodrugs formulated with enteric coating. Once absorbed, they accumulate in the acidic canaliculi of active parietal cells and require protonation to convert into active sulfenamide derivatives, which irreversibly bind H+/K+-ATPase pumps. Eating stimulates maximal insertion of proton pumps into the canalicular membrane, so taking the PPI 30 minutes before the first meal ensures peak plasma levels coincide with active proton pumps.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "PHARM020",
+          "question": "State the role of Metoclopramide as a prokinetic and antiemetic.",
+          "answer": "Metoclopramide blocks D2 receptors in the chemoreceptor trigger zone (CTZ) to exert an antiemetic effect. In the GI tract, it stimulates 5-HT4 receptors (enhancing acetylcholine release) and antagonizes D2 receptors, increasing lower esophageal sphincter tone, gastric emptying, and upper GI peristalsis.",
+          "type": "short_question",
+          "important": false,
+          "examTag": "Written"
+        }
+      ]
+    },
+    {
+      "id": "pharm-ch-08",
+      "number": 8,
+      "title": "Endocrine Pharmacology",
+      "questions": [
+        {
+          "id": "PHARM021",
+          "question": "Describe the mechanism of action and major contraindications of Metformin.",
+          "answer": "Mechanism: Metformin activates AMP-activated protein kinase (AMPK), inhibiting hepatic gluconeogenesis and glycogenolysis while improving peripheral insulin sensitivity and glucose uptake without stimulating insulin secretion (minimal hypoglycemia risk).\n\nContraindications: Severe renal impairment (eGFR < 30 mL/min/1.73m2), metabolic acidosis, severe hepatic failure, decompensated heart failure, and severe hypoxia/sepsis (risk of lactic acidosis).",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "PHARM022",
+          "question": "Why must systemic corticosteroids be tapered gradually after prolonged therapy?",
+          "answer": "Prolonged exogenous corticosteroid therapy suppresses the hypothalamic-pituitary-adrenal (HPA) axis via negative feedback, leading to adrenal cortical atrophy. Abrupt withdrawal can precipitate acute adrenal insufficiency (Addisonian crisis) characterized by hypotension, hypoglycemia, hyponatremia, and shock.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Viva & Written"
+        }
+      ]
+    },
+    {
+      "id": "pharm-ch-09",
+      "number": 9,
+      "title": "Chemotherapy",
+      "questions": [
+        {
+          "id": "PHARM023",
+          "question": "Why is Pyridoxine (Vitamin B6) co-administered with Isoniazid (INH) in tuberculosis?",
+          "answer": "Isoniazid forms hydrazones with pyridoxal phosphate and increases urinary excretion of Vitamin B6, leading to functional pyridoxine deficiency. Since pyridoxal phosphate is a vital cofactor in neurotransmitter and myelin synthesis, deficiency causes peripheral neuropathy. Co-administering Pyridoxine (10–25 mg/day) prevents INH-induced peripheral neuropathy.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "Prof High-Yield"
+        },
+        {
+          "id": "PHARM024",
+          "question": "Classify beta-lactam antibiotics and state why Clavulanic acid is combined with Amoxicillin.",
+          "answer": "Beta-lactam classes: Penicillins, Cephalosporins, Carbapenems (e.g., Meropenem), and Monobactams (Aztreonam).\n\nClavulanic acid is a 'suicide' beta-lactamase inhibitor with weak intrinsic antibacterial activity. When combined with Amoxicillin (Co-amoxiclav), it irreversibly binds bacterial beta-lactamase enzymes, protecting Amoxicillin from hydrolysis and restoring activity against beta-lactamase-producing organisms.",
+          "type": "short_question",
+          "important": true,
+          "examTag": "DU / CU Prof"
+        },
+        {
+          "id": "PHARM025",
+          "question": "Why are Aminoglycosides administered as a once-daily high-dose regimen in many infections?",
+          "answer": "Aminoglycosides exhibit concentration-dependent killing and a prolonged post-antibiotic effect (PAE). Once-daily dosing achieves a high peak-to-MIC ratio for maximal bactericidal efficacy while allowing trough plasma concentrations to drop low enough between doses to reduce drug accumulation in renal cortex and inner ear, lowering nephrotoxicity and ototoxicity.",
+          "type": "viva",
+          "important": false,
+          "examTag": "Viva Card"
+        }
+      ]
+    },
+    {
+      "id": "pharm-ch-10",
+      "number": 10,
+      "title": "Miscellaneous",
+      "questions": [
+        {
+          "id": "PHARM026",
+          "question": "Name four specific antidotes for common poisonings.",
+          "answer": "1. Paracetamol poisoning: N-acetylcysteine (NAC)\n2. Opioid overdose: Naloxone\n3. Benzodiazepine overdose: Flumazenil\n4. Iron poisoning: Deferoxamine\n5. Organophosphorus poisoning: Atropine + Pralidoxime\n6. Heparin overdose: Protamine sulfate",
+          "type": "viva",
+          "important": true,
+          "examTag": "Viva Favorite"
+        },
+        {
+          "id": "PHARM027",
+          "question": "Define Pharmacovigilance and Adverse Drug Reaction (ADR) with examples.",
+          "answer": "Pharmacovigilance is the science and activities relating to the detection, assessment, understanding, and prevention of adverse effects or any other drug-related problems.\n\nAn Adverse Drug Reaction (ADR) is a response to a medicine which is noxious and unintended, and which occurs at doses normally used in humans (e.g., Stevens-Johnson syndrome with Carbamazepine, Red Man syndrome with rapid IV Vancomycin).",
+          "type": "short_question",
+          "important": false,
+          "examTag": "Written"
+        }
+      ]
+    }
+  ]
+}

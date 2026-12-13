@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Medicinae QB logo">
+  <defs>
+    <linearGradient id="mqb-navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2942"/>
+      <stop offset="100%" stop-color="#1d6fa5"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#mqb-navy)"/>
+  <path d="M30 34c0-5 4-9 9-9h21c3 0 6 2 8 5 2-3 5-5 8-5h21c5 0 9 4 9 9v56c0 5-4 9-9 9H75c-4 0-7 2-9 5-2-3-5-5-9-5H39c-5 0-9-4-9-9V34z" fill="#ffffff" fill-opacity="0.14"/>
+  <path d="M36 37c0-3.3 2.7-6 6-6h18c3 0 5.5 2 6.5 4.8 1-2.8 3.5-4.8 6.5-4.8h18c3.3 0 6 2.7 6 6v50c0 3.3-2.7 6-6 6H73c-3 0-5.5 1.8-6.5 4.2-1-2.4-3.5-4.2-6.5-4.2H42c-3.3 0-6-2.7-6-6V37z" fill="#ffffff"/>
+  <path d="M64 36v57" stroke="#0f2942" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="44" y="47" width="14" height="4" rx="2" fill="#1d6fa5"/>
+  <rect x="44" y="56" width="12" height="4" rx="2" fill="#64748b" fill-opacity="0.6"/>
+  <rect x="44" y="65" width="14" height="4" rx="2" fill="#64748b" fill-opacity="0.6"/>
+  <path d="M79 44h6v7h7v6h-7v7h-6v-7h-7v-6h7v-7z" fill="#1d6fa5"/>
+  <rect x="72" y="72" width="18" height="4" rx="2" fill="#0f2942" fill-opacity="0.7"/>
+</svg>

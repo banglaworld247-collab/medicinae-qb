@@ -1,0 +1,189 @@
+@layer components {
+  .reader-shell {
+    --reader-font-size: 1.04rem;
+    --reader-line-height: 1.7;
+    max-inline-size: 52rem;
+    margin-inline: auto;
+  }
+
+  .reader-shell mark {
+    background: #fde047;
+    color: #0f172a;
+    padding: 0 0.15em;
+    border-radius: 3px;
+  }
+
+  .reader-toolbar {
+    position: sticky;
+    inset-block-start: 3.75rem;
+    z-index: 25;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 0.8rem 0.95rem;
+    margin-block-end: 1rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .reader-toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .reader-search-form {
+    display: flex;
+    gap: 0.5rem;
+    flex: 1 1 15rem;
+  }
+
+  .reader-search-input {
+    min-block-size: 44px;
+    padding: 0.45rem 0.8rem;
+  }
+
+  .reader-paper {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: clamp(1rem, 2.5vw, 1.75rem);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .reader-paper-header {
+    padding-block-end: 0.9rem;
+    margin-block-end: 1.1rem;
+    border-block-end: 2px solid var(--brand-accent-soft);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .reader-question-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .question-card {
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.05rem;
+    background: var(--bg-canvas);
+  }
+
+  .question-card--important {
+    border-inline-start: 4px solid #d97706;
+    background: linear-gradient(to right, rgba(245, 158, 11, 0.05), transparent 30%);
+  }
+
+  .question-card--active {
+    border-color: var(--brand-accent);
+    box-shadow: 0 0 0 2px var(--brand-accent-soft);
+  }
+
+  .question-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-block-end: 0.55rem;
+  }
+
+  .question-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .q-number {
+    font-weight: 800;
+    font-size: 0.84rem;
+    color: var(--brand-accent);
+  }
+
+  .q-id {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    background: var(--bg-subtle);
+    padding: 0.15rem 0.45rem;
+    border-radius: 5px;
+  }
+
+  .question-prompt {
+    font-size: calc(var(--reader-font-size) * 1.06);
+    font-weight: 700;
+    line-height: 1.5;
+    color: var(--text-primary);
+    margin-block-end: 0.75rem;
+  }
+
+  .question-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .answer-panel {
+    margin-block-start: 0.85rem;
+    padding: 0.9rem 1rem;
+    border-radius: var(--radius-sm);
+    background: var(--bg-subtle);
+    border-inline-start: 3px solid var(--brand-accent);
+    font-size: var(--reader-font-size);
+    line-height: var(--reader-line-height);
+    color: var(--text-primary);
+    white-space: pre-line;
+  }
+
+  .answer-label {
+    display: block;
+    font-size: 0.74rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--brand-accent);
+    margin-block-end: 0.3rem;
+  }
+
+  .bookmark-btn[aria-pressed="true"] {
+    background: var(--status-warning-bg);
+    color: var(--status-warning-text);
+    border-color: transparent;
+  }
+
+  .reader-footer-nav {
+    margin-block-start: 1.35rem;
+    padding-block-start: 1rem;
+    border-block-start: 1px solid var(--border-color);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .student-watermark {
+    margin-block-start: 1.1rem;
+    padding-block-start: 0.7rem;
+    border-block-start: 1px dashed var(--border-color);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.4rem;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+  }
+}
